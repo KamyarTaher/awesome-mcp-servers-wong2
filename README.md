@@ -251,6 +251,7 @@ Official integrations are maintained by companies building production ready MCP 
 - **[Supadata](https://github.com/supadata-ai/mcp)** - Official MCP server for [Supadata](https://supadata.ai) - YouTube, TikTok, X and Web data for makers.
 - **[Square](https://github.com/square/square-mcp-server)** - A Model Context Protocol (MCP) server for square
 - **[StarRocks](https://github.com/StarRocks/mcp-server-starrocks)** - Interact with [StarRocks](https://www.starrocks.io/)
+- **[StrictScore](https://github.com/KamyarTaher/strictscore-mcp)** - Official [StrictScore](https://strictscore.com/developers) read-only MCP server for fundamental analysis across 969 cryptocurrencies (6-pillar STRICT score, dated primary-source citations, risk factors, daily Market Health composite, and public prediction track record).
 - **[Stripe](https://github.com/stripe/agent-toolkit)** - Interact with Stripe API
 - **[TalentoHQ](https://hr.talentohq.com/mcp)** – Connect to the [TalentoHQ HR software](https://talentohq.com/features/mcp) via MCP. Transform your organization with the AI first HR software.
 - **[Taskade](https://github.com/taskade/mcp)** – Connect to the [Taskade platform](https://www.taskade.com/) via MCP. Access tasks, projects, workflows, and AI agents in real-time through a unified workspace and API.
